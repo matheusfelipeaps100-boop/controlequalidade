@@ -1,0 +1,4 @@
+granulometria	https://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@github.com/matheusfelipeaps100-boop/granulometria-solver-pro.git (fetch)
+granulometria	https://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@github.com/matheusfelipeaps100-boop/granulometria-solver-pro.git (push)
+origin	https://github.com/matheusfelipeaps100-boop/granulometria-solver-pro.git (fetch)
+origin	https://github.com/matheusfelipeaps100-boop/granulometria-solver-pro.git (push)
